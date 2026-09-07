@@ -1,0 +1,13 @@
+{
+  "name": "victoriametrics-ai-connect",
+  "version": "1.0.0",
+  "description": "VictoriaMetrics AI Connect — metrics tools: health, instant/range PromQL query, label names/values, series, import, delete series, tsdb status, flags, export. Servio Protocol sidecar over the VictoriaMetrics REST API.",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "keywords": ["victoriametrics", "metrics", "monitoring", "promql", "tsdb", "ai", "mcp", "servio"],
+  "author": "Gold Technology",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/chgold/victoriametrics-ai-connect.git" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "express": "^4.19.2", "node-fetch": "^2.7.0" }
+}
