@@ -1,10 +1,13 @@
 {
   "name": "victoriametrics-ai-connect",
-  "version": "1.0.0",
-  "description": "VictoriaMetrics AI Connect — metrics tools: health, instant/range PromQL query, label names/values, series, import, delete series, tsdb status, flags, export. Servio Protocol sidecar over the VictoriaMetrics REST API.",
+  "version": "2.0.0",
+  "description": "VictoriaMetrics AI Connect — Goldnat Servio sidecar for VictoriaMetrics (time-series database): read-only, hide-list guarded tools over its HTTP API (PromQL / MetricsQL instant and range queries with cost caps, series, labels, targets, metadata, cardinality). OAuth 2 + PKCE via servio-sidecar-kit.",
   "main": "src/index.js",
-  "scripts": { "start": "node src/index.js" },
-  "keywords": ["victoriametrics", "metrics", "monitoring", "promql", "tsdb", "ai", "mcp", "servio"],
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": ["victoriametrics", "metrics", "monitoring", "promql", "metricsql", "observability", "ai", "mcp", "servio"],
   "author": "Gold Technology",
   "license": "MIT",
   "repository": { "type": "git", "url": "https://github.com/chgold/victoriametrics-ai-connect.git" },
